@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#101827" />
+  <meta name="description" content="Personal profile and links for [Your Name]." />
+  <title>M.Afif | Cloverism</title>
+
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #111c2e;
+      --card-soft: #17243a;
+      --text: #f4f7fb;
+      --muted: #a7b4c7;
+      --accent: #a7e3bd;
+      --line: rgba(255,255,255,.11);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 40px 18px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(91, 150, 125, .16), transparent 35%),
+        radial-gradient(ellipse at 90% 85%, rgba(73, 106, 160, .16), transparent 35%),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    .profile {
+      width: min(100%, 560px);
+      padding: 36px;
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      background: linear-gradient(160deg, rgba(23,36,58,.97), rgba(13,22,37,.98));
+      box-shadow: 0 24px 80px rgba(0,0,0,.32);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(167,227,189,.35);
+      border-radius: 14px;
+      color: var(--accent);
+      font-size: 25px;
+    }
+
+    .brand-name {
+      font-size: .9rem;
+      font-weight: 750;
+      letter-spacing: .19em;
+    }
+
+    .eyebrow {
+      margin: 0 0 10px;
+      color: var(--accent);
+      font-size: .72rem;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.3rem, 8vw, 3.5rem);
+      line-height: 1.05;
+      letter-spacing: -.055em;
+      overflow-wrap: anywhere;
+    }
+
+    .profession {
+      margin: 14px 0 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+      line-height: 1.6;
+    }
+
+    .details {
+      display: grid;
+      gap: 12px;
+      margin: 30px 0;
+      padding: 20px 0;
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .detail-label {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--muted);
+      font-size: .68rem;
+      font-weight: 700;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .detail-value {
+      font-size: .96rem;
+      line-height: 1.5;
+    }
+
+    .social-heading {
+      margin: 0 0 14px;
+      font-size: .78rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+    }
+
+    .socials {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .social-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-width: 0;
+      padding: 14px 15px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      color: var(--text);
+      background: rgba(255,255,255,.035);
+      text-decoration: none;
+      font-size: .92rem;
+      transition: border-color .2s ease, background .2s ease, transform .2s ease;
+    }
+
+    .social-link:hover,
+    .social-link:focus-visible {
+      border-color: rgba(167,227,189,.55);
+      background: rgba(167,227,189,.08);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .arrow { color: var(--accent); }
+
+    footer {
+      margin-top: 30px;
+      color: #8493a9;
+      font-size: .75rem;
+      text-align: center;
+    }
+
+    @media (max-width: 420px) {
+      .profile { padding: 26px 21px; }
+      .socials { grid-template-columns: 1fr; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="profile">
+    <header class="brand">
+      <div class="brand-mark" aria-hidden="true">✿</div>
+      <div class="brand-name">CLOVERISM</div>
+    </header>
+
+    <section aria-labelledby="profile-name">
+      <p class="eyebrow">Personal profile</p>
+      <h1 id="profile-name">Muhammad Afif</h1>
+      <p class="profession">Full-Stack dev and Game Designer</p>
+    </section>
+
+    <section class="details" aria-label="Profile details">
+      <div>
+        <span class="detail-label">Studio / Brand</span>
+        <div class="detail-value">Cloverism</div>
+      </div>
+      <div>
+        <span class="detail-label">School / Institution</span>
+        <div class="detail-value">Management and Sciences University</div>
+      </div>
+    </section>
+
+    <section aria-labelledby="social-heading">
+      <h2 class="social-heading" id="social-heading">Find me online</h2>
+      <nav class="socials" aria-label="Social media links">
+        <!-- Replace each # with your full profile URL, e.g. https://github.com/yourusername -->
+        <a class="social-link" href="https://github.com/clover192882-cmyk" target="_blank" rel="noopener noreferrer">
+          <span>GitHub</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://www.linkedin.com/in/muhammad-afif-4aa158453?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">
+          <span>LinkedIn</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://www.instagram.com/cloverism_992?gwpx=Y3R5MGl6NXNyMXRv" target="_blank" rel="noopener noreferrer">
+          <span>Instagram</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+        <a class="social-link" href="https://www.facebook.com/profile.php?id=61572677862344" target="_blank" rel="noopener noreferrer">
+          <span>Facebook</span><span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </section>
+
+    <footer>© <span id="year"></span> Cloverism · Made with purpose.</footer>
+  </main>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
